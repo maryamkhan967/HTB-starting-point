@@ -21,9 +21,10 @@ HTB-Starting-Point/
 │   ├── Oopsie.docx
 │   ├── Archetype.docx
 │   ├── Unified.docx
+│  
 │
 └── README.md
-
+```
 
 ## Tier 1 – Beginner
 
@@ -49,6 +50,7 @@ Machines:
 - Oopsie
 - Archetype
 - Unified
+- More machines will be added.
 
 **Focus Areas:**
 - In-depth service enumeration
