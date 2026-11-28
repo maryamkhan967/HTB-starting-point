@@ -1,40 +1,88 @@
 # Hack The Box – Starting Point Walkthroughs
 
-This repository contains my hands-on walkthroughs of **Hack The Box (HTB) Starting Point machines**, covering Tier 1 and Tier 2.
+This repository contains my practical walkthroughs of free **Hack The Box (HTB) Starting Point** machines, covering Tier 1 and Tier 2.
 
-Each machine walkthrough is documented in Microsoft Word (.docx) format, including practical steps, commands, enumeration results, exploitation techniques, and key learning points.
+Each walkthrough is documented in Microsoft Word (.docx) format, including enumeration, commands, findings, exploitation steps, and flags.
 
-## Contents
+## Repository Structure
 
-| Tier | Description |
-|---|---|
-| Tier 1 | Beginner-friendly machines focusing on fundamental enumeration and basic exploitation. |
-| Tier 2 | Machines involving more detailed enumeration, service analysis, and exploitation techniques. |
+```text
+HTB-Starting-Point/
+│
+├── Tier-1/
+│   ├── Crocodile.docx
+│   ├── Responder.docx
+│   ├── Sequel.docx
+│   ├── Appointment.docx
+│   └── Three.docx
+│
+├── Tier-2/
+│   ├── Vaccine.docx
+│   ├── Oopsie.docx
+│   ├── Archetype.docx
+│   ├── Unified.docx
+│
+└── README.md
 
-## Topics Covered
 
-- Network Scanning and Enumeration
-- Service and Port Enumeration
-- Vulnerability Identification
-- Initial Access and Exploitation
-- Password Cracking
-- Linux and Windows Fundamentals
-- Privilege and Credential Analysis
-- Practical Use of Security Tools
+## Tier 1 – Beginner
+
+Machines:
+- Crocodile
+- Responder
+- Sequel
+- Appointment
+- Three
+
+**Focus Areas:**
+- Basic network scanning and enumeration
+- FTP, SMB and other service enumeration
+- Web application enumeration
+- SQL injection fundamentals
+- Password discovery and authentication
+- Basic exploitation techniques
+
+## Tier 2 – Intermediate
+
+Machines:
+- Vaccine
+- Oopsie
+- Archetype
+- Unified
+
+**Focus Areas:**
+- In-depth service enumeration
+- Identifying multiple attack vectors
+- Chaining exploitation steps
+- Initial access and foothold
+- Linux and Windows privilege escalation
+- Credential discovery and system compromise
+
+## Tools & Technologies
+
+- Nmap
+- Netcat
+- Gobuster
+- Burp Suite
+- SQLMap
+- FTP / SMB
+- John the Ripper
+- SSH
+- Linux command-line utilities
 
 ## Learning Objectives
 
 - Develop practical penetration testing skills.
-- Improve network and service enumeration techniques.
-- Understand common vulnerabilities and exploitation methods.
-- Gain hands-on experience with Linux and Windows environments.
-- Document findings and build a personal cybersecurity knowledge base.
+- Strengthen network and service enumeration.
+- Understand vulnerabilities and exploitation techniques.
+- Improve Linux and Windows security knowledge.
+- Practice real-world penetration testing workflows.
 
 ## Disclaimer
 
-These walkthroughs are created for educational purposes as part of my personal cybersecurity learning journey.
+These walkthroughs are documented for educational purposes as part of my personal cybersecurity learning journey.
 
-All machines and exercises are from Hack The Box. Please attempt the machines yourself before referring to the walkthroughs.
+All exercises are performed on Hack The Box lab machines. Try solving each machine independently before referring to the walkthroughs.
 
 **Platform:** [Hack The Box](https://www.hackthebox.com/)
 
