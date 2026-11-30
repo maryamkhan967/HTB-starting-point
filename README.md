@@ -21,6 +21,7 @@ HTB-Starting-Point/
 │   ├── Oopsie.docx
 │   ├── Archetype.docx
 │   ├── Unified.docx
+|
 │  
 └── README.md
 ,,,
