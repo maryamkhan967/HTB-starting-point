@@ -1,8 +1,8 @@
 # Hack The Box – Starting Point Walkthroughs
 
-This repository contains my practical walkthroughs of free **Hack The Box (HTB) Starting Point** machines, covering Tier 1 and Tier 2.
+This repository contains my practical walkthroughs of free **Hack The Box (HTB) Starting Point** machines, covering both Tier 1 and Tier 2.
 
-Each walkthrough is documented in Microsoft Word (.docx) format, including enumeration, commands, findings, exploitation steps, and flags.
+Each walkthrough is documented in Microsoft Word (`.docx`) format, including enumeration, commands, findings, exploitation steps, and flags.
 
 ## Repository Structure
 
@@ -20,15 +20,14 @@ HTB-Starting-Point/
 │   ├── Vaccine.docx
 │   ├── Oopsie.docx
 │   ├── Archetype.docx
-│   ├── Unified.docx
-|
-│  
+│   └── Unified.docx
+│
 └── README.md
-,,,
+```
 
 ## Tier 1 – Beginner
 
-Machines:
+**Machines:**
 - Crocodile
 - Responder
 - Sequel
@@ -37,7 +36,7 @@ Machines:
 
 **Focus Areas:**
 - Basic network scanning and enumeration
-- FTP, SMB and other service enumeration
+- FTP, SMB, and other service enumeration
 - Web application enumeration
 - SQL injection fundamentals
 - Password discovery and authentication
@@ -45,7 +44,7 @@ Machines:
 
 ## Tier 2 – Intermediate
 
-Machines:
+**Machines:**
 - Vaccine
 - Oopsie
 - Archetype
@@ -56,7 +55,7 @@ Machines:
 - In-depth service enumeration
 - Identifying multiple attack vectors
 - Chaining exploitation steps
-- Initial access and foothold
+- Initial access and establishing a foothold
 - Linux and Windows privilege escalation
 - Credential discovery and system compromise
 
@@ -75,10 +74,10 @@ Machines:
 ## Learning Objectives
 
 - Develop practical penetration testing skills.
-- Strengthen network and service enumeration.
-- Understand vulnerabilities and exploitation techniques.
+- Strengthen network and service enumeration techniques.
+- Understand vulnerabilities and exploitation methodologies.
 - Improve Linux and Windows security knowledge.
-- Practice real-world penetration testing workflows.
+- Practice structured penetration testing workflows.
 
 ## Disclaimer
 
