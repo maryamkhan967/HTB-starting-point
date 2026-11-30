@@ -1,5 +1,6 @@
-This folder contains my hands-on walkthroughs of free Hack The Box (HTB) Starting Point Tier 2 machines.
-Each machine is documented in pdf format, covering the practical process of enumeration, service analysis, vulnerability identification, exploitation, and flag discovery.
+This folder documents my hands-on experience solving Hack The Box (HTB) Starting Point – Tier 2 machines. It contains practical walkthroughs, enumeration techniques, vulnerability identification, exploitation steps, privilege escalation, and key takeaways from each machine.
+
+The purpose of this repository is to strengthen my intermediate penetration testing skills through practical labs and document the methodologies, tools, and techniques used during each assessment.
 
 **Author:** Maryam Khan
 
