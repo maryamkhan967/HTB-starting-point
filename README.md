@@ -49,7 +49,6 @@ HTB-Starting-Point/
 - Oopsie
 - Archetype
 - Unified
-- More machines will be added.
 
 **Focus Areas:**
 - In-depth service enumeration
