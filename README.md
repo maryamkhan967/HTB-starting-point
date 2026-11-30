@@ -22,9 +22,7 @@ HTB-Starting-Point/
 │   ├── Archetype.docx
 │   ├── Unified.docx
 │  
-│
 └── README.md
-```
 
 ## Tier 1 – Beginner
 
